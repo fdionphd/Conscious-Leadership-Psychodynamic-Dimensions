@@ -1,7 +1,7 @@
 # The Architecture of Conscious Leadership: A White Paper on Refining Character through Psychodynamic Dimensions
 **Date:** October 26, 2023  
 **Subject:** Strategic Character Refinement for Organizational and Personal Excellence  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 **Target Audience:** Executive Leadership, HR Professionals, Organizational Psychologists, and Decision Makers  
 
 ---
@@ -195,5 +195,5 @@ Character refinement through Psychodynamic Dimensions offers a comprehensive alt
 *   **Decoupling:** The psychological process of separating authentic response from automatic, conditioned reactions.
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Architecture of Conscious Leadership: A White Paper on Refining Character through Psychodynamic Dimensions*. TUOS Press. https://doi.org/10.5281/zenodo.18398737  
-**Author ORCID:** F. Dion, Ph.D. [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Architecture of Conscious Leadership: A White Paper on Refining Character through Psychodynamic Dimensions*. TUOS Press. https://doi.org/10.5281/zenodo.18398737  
+**Author ORCID:** Dion Fryson, Ph.D. [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
